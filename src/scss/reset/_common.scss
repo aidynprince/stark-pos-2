@@ -1,0 +1,31 @@
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    // color: var(--color-heading);
+    color: $stp-dark;
+    text-decoration: none;
+    outline: none;
+}
+
+
+a:hover,
+a:focus,
+a:active {
+    text-decoration: none;
+    outline: none;
+    // color: var(--color-primary);
+    color: $stp-dark;
+}
+
+a:focus {
+    outline: none;
+}
+
+nav ul,
+nav ol {
+    list-style: none;
+    list-style-image: none;
+}

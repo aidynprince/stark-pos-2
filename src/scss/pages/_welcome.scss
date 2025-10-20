@@ -1,0 +1,22 @@
+.welcome-content-wrapper {
+    padding: 36px;
+    background-color: $stp-grey;
+    border-radius: 15px;
+}
+
+.content-header__left {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.content-header__left-icon {
+    display: flex;
+    gap: 10px;
+
+    div {
+        background-color: #fff;
+        padding: 5px;
+        border-radius: 50%;
+    }
+}

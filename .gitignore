@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.phpunit.result.cache
+/.idea
+/.vscode
+/node_modules
+/public/build
+/dist
+Thumbs.db
