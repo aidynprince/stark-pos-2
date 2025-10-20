@@ -1,5 +1,6 @@
 $(document).ready(function ($) {
-  console.log("from jquery lib");
+    console.log("from jquery lib");
 
-  initNavBar();
+    initNavBar();
 });
+require("bootstrap/dist/js/bootstrap.bundle");

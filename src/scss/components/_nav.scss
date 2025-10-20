@@ -1,66 +1,66 @@
-.nav-wrapper {
-}
+// .nav-wrapper {
+// }
 
-.logo {
-    font-size: 20px;
-    font-weight: bold;
-    text-transform: uppercase;
-}
-.nav-area__right {
-    display: flex;
-    align-items: center;
-    gap: 60px;
-}
+// .logo {
+//     font-size: 20px;
+//     font-weight: bold;
+//     text-transform: uppercase;
+// }
+// .nav-area__right {
+//     display: flex;
+//     align-items: center;
+//     gap: 60px;
+// }
 
-.nav-area__left {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
+// .nav-area__left {
+//     display: flex;
+//     align-items: center;
+//     gap: 15px;
+// }
 
-.nav-area {
-    ul {
-        padding: 0;
-        margin: 0;
-        display: flex;
-        align-items: center;
-        gap: 40px;
+// .nav-area {
+//     ul {
+//         padding: 0;
+//         margin: 0;
+//         display: flex;
+//         align-items: center;
+//         gap: 40px;
 
-        li {
-            margin: 0;
-            padding: 0;
+//         li {
+//             margin: 0;
+//             padding: 0;
 
-            a {
-                padding: 38px 0;
-                display: block;
-                color: #000000;
-                font-size: 16px;
-                // font-family: var(--font-medium);
-            }
-        }
-    }
-}
+//             a {
+//                 padding: 38px 0;
+//                 display: block;
+//                 color: #000000;
+//                 font-size: 16px;
+//                 // font-family: var(--font-medium);
+//             }
+//         }
+//     }
+// }
 
-.navbar-placeholder {
-    z-index: 999;
-}
+// .navbar-placeholder {
+//     z-index: 999;
+// }
 
-.navbar-wrapper {
-    width: 100%;
-    height: 4.6rem;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 20;
-    transition: all 0.4s;
+// .navbar-wrapper {
+//     width: 100%;
+//     height: 4.6rem;
+//     position: fixed;
+//     top: 0;
+//     left: 0;
+//     z-index: 20;
+//     transition: all 0.4s;
 
-    .navbar-brand {
-        img {
-            height: 28px;
-        }
-    }
-}
+//     .navbar-brand {
+//         img {
+//             height: 28px;
+//         }
+//     }
+// }
 
-.navbar-menu {
-    display: none;
-}
+// .navbar-menu {
+//     display: none;
+// }
